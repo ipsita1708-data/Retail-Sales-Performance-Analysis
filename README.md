@@ -116,13 +116,13 @@ The dashboard supports the following business questions:
 ## Dashboard Screenshots
 
 ### 1. Retail Sales Overview
-![Retail Sales Overview](Retail Sales Overview.png)
+![Retail Sales Overview](Retail%20Sales%20Overview.png)
 
 ### 2. Store and Product Analysis
-![Store and Product Analysis](Store and Product Analysis.png)
+![Store and Product Analysis](Store%20and%20Product%20Analysis.png)
 
 ### 3. Customer Sales Details
-![Customer Sales Details](Customer Sales Details.png)
+![Customer Sales Details](Customer%20Sales%20Details.png)
 
  8. Key Insights
 
