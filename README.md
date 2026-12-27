@@ -114,13 +114,13 @@ The dashboard supports the following business questions:
  7. Dashboard Screenshots
 
 ### Retail Sales Overview
-![Retail Sales Overview](Screenshots/Retail_Sales_Overview.webp)
+![Retail Sales Overview](Retail_Sales_Overview.webp)
 
 ### Store and Product Analysis
-![Store and Product Analysis](Screenshots/Store_Product_Analysis.webp)
+![Store and Product Analysis](Store_Product_Analysis.webp)
 
 ### Customer Sales Details
-![Customer Sales Details](Screenshots/Customer_Sales_Details.webp)
+![Customer Sales Details](Customer_Sales_Details.webp)
 
  8. Key Insights
 
